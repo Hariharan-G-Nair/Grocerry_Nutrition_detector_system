@@ -1,0 +1,8 @@
+Groq_API_NF_key.py
+Food Detection.v2i.yolov8/
+*.jpg
+*.png
+*.txt
+runs/
+datasets/
+_pycache_
